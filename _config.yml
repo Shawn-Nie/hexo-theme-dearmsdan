@@ -1,4 +1,4 @@
-# ---------------------------------------------------------------
+﻿# ---------------------------------------------------------------
 # ---------------------------------------------------------------
 #  配置文件 大纲
 #  基本配置  *********
@@ -60,9 +60,9 @@
 #  基本配置  *********
 # ---------------------------------------------------------------
 
-sitename: hi mogul # 网站名字
-sitekeywords: hi mogul,hexo-theme-dearmsdan一款Hexo主题宝钻蓝色,It gives people a sense of emptiness,hexo简约主题,HEXO,dearmsdan.com # 网站关键词
-sitedescription: It gives people a sense of emptiness  # 网站描述
+sitename: Shawn's Work Note # 网站名字
+sitekeywords: Shawn's Tech-Blog
+sitedescription: Write Down the New Learnt  # 网站描述
 
 # 鼠标指针配置
 cursor:
@@ -77,7 +77,7 @@ cursor:
 # 网站小图标
 favicon: 
   href: /logo.png # 网站图标
-  type: image/png # 图标类型，可能的值有(image/png, image/vnd.microsoft.icon, image/x-icon, image/gif)
+  type: image/x-icon # 图标类型，可能的值有(image/png, image/vnd.microsoft.icon, image/x-icon, image/gif)
   
 # 阿里 图标库 
 aliiconfont: //at.alicdn.com/t/font_1605171_5fpik914nu9.css
@@ -119,6 +119,7 @@ jquerypjax:
 toc:
   css: /resources/toc/toc.css
   pageslide: /resources/toc/jquery.pageslide.js
+
 #  复制功能插件
 copycode: 
   lib: /js/copycode/clipboard.min.js
@@ -134,8 +135,8 @@ mathjax:
 
 dearmsdan:
   logo:  #logo图标设置（ico/png填其中之一就好了
-    ico: DearMsDanIconFont icon-zh    #这里将logo设置 图标库ICO
-    png:   					                  #这里将logo设置图片
+    #ico: DearMsDanIconFont icon-zh    #这里将logo设置 图标库ICO
+    png: /avatar.png  					                  #这里将logo设置图片
     size: 50px # 设置logo大小
   title: 
     size: 20px # 设置网站名字大小
@@ -144,12 +145,12 @@ dearmsdan:
 menu:
   首页:
     - /
-  关于:
-    - about.html
+  #关于:
+  #  - about.html
   留言板:
     - /valine.html
-  友情链接:
-    - /link.html
+  #友情链接:
+  #  - /link.html
   
 
     
@@ -164,27 +165,33 @@ menu:
 # dearHead PhotoHead 填写一个即可
 # 尽可能选择正比例图片！！！，比例差距大可以修改 ejs 模板源文件 sidebar.ejs 5~ 10行左右
 dearHead: /Pexels.gif             # 普通头像
-PhotoHead: /resources/qiaoba.png  # 特效头像 
+PhotoHead: /resources/avatar.jpg  # 特效头像 
 dearHeadlogo: /logo.png # 遮罩 logo
 
 
 # 社交按钮配置
 socialbtn:
   GitHub:
-    - https://github.com/ZHD99/
+    - https://github.com/Shawn-Nie/
     - icon-git
+  BitBucket:
+    - https://bitbucket.org/Shawn_Nie/
+    - icon-mulu
+#  WeChat:
+#    - https://bitbucket.org/Shawn_Nie/
+#    - icon-weixin-copy
   email:
-    - mailto:dearmsdan@outlook.com
+    - mailto:nie_yushuang@outlook.com
     - icon-youxiang
-  netease:
-    - https://music.163.com/
-    - icon-netease
-  qq:
-    - https://wpa.qq.com/msgrd?v=3&uin=2646405301&site=qq&menu=yes
-    - icon-qq
-  weibo:
-    - https://weibo.com/
-    - icon-weibo
+  #netease:
+    #- https://music.163.com/
+    #- icon-netease
+  #qq:
+    #- https://wpa.qq.com/msgrd?v=3&uin=2646405301&site=qq&menu=yes
+    #- icon-qq
+  #weibo:
+    #- https://weibo.com/
+    #- icon-weibo
 
 
 
@@ -199,14 +206,14 @@ count:
 
 # 文章类
 side:
-  archive: 文章归档
-  categories: 文章分类
-  recent_posts: 最新文章
+#  archive: 文章归档
+#  categories: 文章分类
+#  recent_posts: 最新文章
   tagcloud: 标签 
   axis: 
     name: 时间轴
     link: /axis.html
-    enable: true  # 时间轴开启:true   关闭:f 
+    enable: f  # 时间轴开启:true   关闭:f 
     
 
   
@@ -224,29 +231,29 @@ sides:
 	
 # 可自定义一级或者二级目录，按照以下规则添加
 # cataTarget跳转方式，在当前页跳转 或 重新打开一页，可参看HTML a标签，target属性
-cataTarget: _self # 当前 _self 重新打开_blank 
-Catalog:
-  自定义目录1:
-    没想好1: 
-      - https://www.baidu.com/
-    email:
-      - mailto:dearmsdan@outlook.com
-    没想好3:
-      - /about3.html
-  没想好目录2:
-    地址1: 
-      - /about3.html
-    地址2:
-      - /about2.html
-    地址3:
-      - /about1.html
-  没想好目录3:
-    没想好1: 
-      - /about3.html
-    没想好2:
-      - /about2.html
-    没想好3:
-      - /about1.html
+#cataTarget: _self # 当前 _self 重新打开_blank 
+#Catalog:
+#  自定义目录1:
+#    没想好1: 
+#      - https://www.baidu.com/
+#    email:
+#      - mailto:dearmsdan@outlook.com
+#    没想好3:
+#      - /about3.html
+#  没想好目录2:
+#    地址1: 
+#      - /about3.html
+#    地址2:
+#      - /about2.html
+#    地址3:
+#      - /about1.html
+#  没想好目录3:
+#    没想好1: 
+#      - /about3.html
+#    没想好2:
+#      - /about2.html
+#    没想好3:
+#      - /about1.html
 	
 	
 
@@ -256,7 +263,7 @@ Catalog:
 #  unit.ejs 
 # ---------------------------------------------------------------
 
-# 音乐播放器
+#  音乐播放器
 player:
   audio:
     css: /resources/meuplayer/css/player.css
@@ -286,14 +293,14 @@ jscex:
 # footer 版权和一些信息
 footer:
   # text 和 beian 信息都可以删除或者修改
-  text: ""
+  text: "著作权归作者所有，转载请联系作者获得授权。"
   
-  beian: "<a style='color:#939393;' href='http://hn.beian.miit.gov.cn/' target='_blank'> <img width='16px' src='https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png' />湘ICP备20001824号 </a>·<a target='_blank' href='http://www.beian.gov.cn/portal/registerSystemInfo' style='display:inline-block;text-decoration:none;height:20px;line-height:20px;'><p style='height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;'>湘公网安备 43010302001049号</p></a>"
+  #beian: "<a style='color:#939393;' href='http://hn.beian.miit.gov.cn/' target='_blank'> <img width='16px' src='https://img.alicdn.com/tfs/TB1..50QpXXXXX7XpXXXXXXXXXX-40-40.png' />湘ICP备20001824号 </a>·<a target='_blank' href='http://www.beian.gov.cn/portal/registerSystemInfo' style='display:inline-block;text-decoration:none;height:20px;line-height:20px;'><p style='height:20px;line-height:20px;margin: 0px 0px 0px 5px; color:#939393;'>湘公网安备 43010302001049号</p></a>"
 
 # footer 页jio的时间
 # 时间年月日，注意月份是0-11 !!
   time: 
-    year: 2019
+    year: 2016
     m: 11
     d: 25
 
@@ -310,8 +317,8 @@ footer:
 copyright:
   author: 本文作者
   permalink: 本文链接
-  author_: '德阿姆斯丹 · 迪尔斯'  # 默认作者
-  permalink_: https://www.dearmsdan.com/ # 可不填, 自动设置为您的 config(site) 设置
+  author_: 'Shawn-Nie'  # 默认作者
+  permalink_: # 可不填, 自动设置为您的 config(site) 设置
 
 
 # ---------------------------------------------------------------
@@ -326,14 +333,22 @@ link:
 links: 		 # 被遍历的所有网站信息
 
 #***** 以下为示例模板，具体参考文档
-  百度...:  # 友情链接的名字
-    img: /logo.png   # 友情链接的图片
-    link: https://www.baidu.com/ # 网址
-    description: "全球最大的中文搜索引擎、致力于让网民更便捷地获取信息，找到所求。百度超过千亿的中文网页数据库，可以瞬间找到相关的搜索结果。"  # 描述
-  腾讯...:
-    img: /logo.png
-    link: https://www.tencent.com/
-    description: "腾讯于1998年11月成立，是一家以互联网为基础的平台公司，通过技术丰富互联网用户的生活，助力企业数字化升级。我们的使命是“用户为本 科技向善"
+  CNCF:  # 友情链接的名字
+    img: /images/cncf.webp   # 友情链接的图片
+    link: https://www.cncf.io/ # 网址
+    description: "Cloud Native Computing Foundation (CNCF) serves as the vendor-neutral home for many of the fastest-growing open source..."  # 描述
+  Coursera:
+    img: /images/coursera.png
+    link: https://www.coursera.org/
+    description: "Join Coursera for free and learn online. Build skills with courses from top universities like Yale, Michigan, Stanford, and leading companies like Google and IBM. Advance your career..."
+  LINUX.ORG: 
+    img: /images/linux.webp
+    link: https://www.linux.org/
+    description: "Friendly Linux Forum"
+  myoctocat:  # 友情链接的名字
+    img: /images/myotcocat.jpg   # 友情链接的图片
+    link: https://myoctocat.com/ # 网址
+    description: "Take a break from your build and create an Octocat that’s all you, from whisker tip to tail."  # 描述
 
 
 # ---------------------------------------------------------------
@@ -629,9 +644,9 @@ pjax:
 valine: 
   enable: true # 填true开启,填f关闭  文章评论
   js: /js/valine.js
-  appId: jNrzXxvqR3NhebnE7swyQBFp-gzGzoHsz
-  appKey: iqXsTlkThMqeaKdhYcgajztG
-  avatar: robohash
+  appId: 6BYKOaD2BNSXzelm2P0DWu1e-gzGzoHsz
+  appKey: IX89U62QVKiCkt0V4RCBaPe9
+  avatar: retro
   placeholder: 留下你的小脚印吧~
   
 # https://img.xjh.me/random_img.php?type=bg&ctype=nature&return=302
@@ -677,51 +692,64 @@ background:
 # 自定义音乐
 #  示例音乐均来自猪厂，artist：作者、poster：歌曲小图片、MP3：音乐格式支持(webmv, ogv, m4v, oga, mp3等等) 
 
-playervolume: 14        # 默认音量 80    值为  0~100
+playervolume: 10        # 默认音量 80    值为  0~100
 playerloop: true        # 默认循环播放： true  不循环播放： false 
-playerpautoPlay: true   # 默认自动播放： true  不自动播放： false 
+playerpautoPlay: false   # 默认自动播放： true  不自动播放： false 
 playerlsit:
-  Right Here Waiting:
-    artist: Richard Marx
-    mp3: http://music.163.com/song/media/outer/url?id=3313653.mp3
-    poster: http://p2.music.126.net/_62h3kA2WCrYEXWL0yaJ7Q==/1743825441658717.jpg?param=130y130
-  勇气:
-    artist: 棉子
-    mp3: http://music.163.com/song/media/outer/url?id=1411358329.mp3
-    poster: http://p2.music.126.net/QcWNRX_0uhckImvF2nN1xA==/109951164573973377.jpg?param=130y130
-  东京不太热:
-    artist: 封茗囧菌
-    mp3: http://music.163.com/song/media/outer/url?id=34723470.mp3
-    poster: http://p1.music.126.net/srjmIxgdjRlCXSjZtl2aaw==/109951163825045428.jpg?param=90y90
-  空山新雨后:
-    artist: 冷十三
-    mp3: http://music.163.com/song/media/outer/url?id=1397565121.mp3
-    poster: http://p1.music.126.net/jio03zzjVqkuofI0054Syg==/109951164433163481.jpg?param=177y177
-  拜拜:
-    artist: 小竖琴
-    mp3: http://music.163.com/song/media/outer/url?id=1383594415.mp3
-    poster: http://p1.music.126.net/aRpHnChT3GFQI7AsqCw6iA==/109951164284919406.jpg?param=130y130
-  冬眠:
-    artist: 司南
-    mp3: http://music.163.com/song/media/outer/url?id=1398663411.mp3
-    poster: http://p1.music.126.net/4KDBaQXnQywQovmqvjx-8Q==/109951164444131697.jpg?param=130y130
-  我的名字:
-    artist: 焦迈奇
-    mp3: http://music.163.com/song/media/outer/url?id=554241732.mp3
-    poster: http://p1.music.126.net/a_rb8pgC5R_hO-lfm7acSw==/109951164019567772.jpg?param=130y130
-  还是分开:
-    artist: 张叶蕾
-    mp3: http://music.163.com/song/media/outer/url?id=465921195.mp3
-    poster: http://p1.music.126.net/tH5FdakJX47uy8mlM0GMWQ==/19218363741925314.jpg?param=130y130
-  云烟成雨:
-    artist: 房东的猫
-    mp3: http://music.163.com/song/media/outer/url?id=513360721.mp3
-    poster: http://p1.music.126.net/DSTg1dR7yKsyGq4IK3NL8A==/109951163046050093.jpg?param=130y130
+  What Did You Learn In School Today?:
+    artist: Pete Seeger
+    mp3: http://music.163.com/song/media/outer/url?id=21432573.mp3
+    poster: https://p1.music.126.net/aVGVxpOq35m5bh_okjhZEA==/777354720848748.jpg
+  Battles and Wastelands:
+    artist: Neo Retros
+#    mp3: http://music.163.com/song/media/outer/url?id=21301195.mp3
+    mp3: ../resources/meuplayer/playlist/Battles and Wastelands_Neo Retros.mp3
+    poster: https://p2.music.126.net/bXzsXZyLIphSgb2DO1ixEw==/109951165966277916.jpg
+  It Never Rains in Southern California:
+    artist: Albert Hammond
+    mp3: http://music.163.com/song/media/outer/url?id=2038981372.mp3
+    poster: https://p2.music.126.net/vc1npd6fbJtL0I2KiuWztg==/109951167054263175.jpg
+  Paloma:
+    artist: Mika
+    mp3: http://music.163.com/song/media/outer/url?id=1394993362.mp3
+    poster: http://p2.music.126.net/P_CRMJf9da5FCp2_PN9WfQ==/109951164433571831.jpg
+  Santa Lucia:
+    artist: Mark Masri
+    mp3: http://music.163.com/song/media/outer/url?id=21102538.mp3
+    poster: https://p2.music.126.net/_DyT8UGCumTV3VagGoJu-Q==/109951163909352233.jpg
+  la paloma:
+    artist: Robertino Loreti
+    mp3: http://music.163.com/song/media/outer/url?id=560757924.mp3
+    poster: http://p1.music.126.net/HBbft9zlwXfxbv2PKPoFxw==/109951163296890223.jpg
+  Белая кошка:
+    artist: Мельница
+    mp3: http://music.163.com/song/media/outer/url?id=27591598.mp3
+    poster: http://p1.music.126.net/aw0jsfqgRAmhtco2VJbE1Q==/2770769302042174.jpg
+  Хороши весной в саду цветочки (feat. Валентина Готовцева):
+    artist: Леонид Серебренников / Валентина Готовцева
+    mp3: http://music.163.com/song/media/outer/url?id=1949851524.mp3
+    poster: https://p2.music.126.net/6evP8V6qqy3XCPaJ3nQpbA==/109951167464184022.jpg
+  La valanga (Polka per fisa):
+    artist: Massimo Castellina
+    mp3: http://music.163.com/song/media/outer/url?id=509737694.mp3
+    poster: http://p2.music.126.net/ARgIfbpduStbC1JtSqpZvA==/109951165734697584.jpg
+#  Can You Feel the Love Tonight:
+#    artist: Il Divo / Heather Headley
+#    mp3: http://music.163.com/song/media/outer/url?id=27937344.mp3
+#    poster: http://p2.music.126.net/5iEXZq5ySe-LG1UuFLi9KA==/109951165968690999.jpg
+  Can You Feel the Love Tonight:
+    artist: Il Divo / Lisa Angell / Il Divo avec Lisa Angell / Bratislava Symphony Orchestra / David Hernando
+    mp3: http://music.163.com/song/media/outer/url?id=1299992065.mp3
+    poster: http://p2.music.126.net/5iEXZq5ySe-LG1UuFLi9KA==/109951165968690999.jpg
+#  Over The Rainbow:
+#    artist: Il Divo
+#    mp3: http://music.163.com/song/media/outer/url?id=4119831.mp3
+#    poster: http://p1.music.126.net/IsjEMK0yWy3OgiRDS6nZjg==/606930418578348.jpg
 	
 	
 	
 	
-AboutMe: '德阿姆斯丹 · 迪尔斯'
+AboutMe: 'Shawn Nie'
 	
 	
 
@@ -750,3 +778,11 @@ AboutMe: '德阿姆斯丹 · 迪尔斯'
 #    video8: 
 #      src: '/dearmsdan/video/Marvel.mp4' 
 #      type: "video/mp4"  # 视频类型
+
+shareto: true
+
+donate:
+  enable: true 
+  alipay_qr:  /images/wechat-qr.jpg
+  wechat_qr:  /images/wechat-qr.jpg
+  paypal_url:

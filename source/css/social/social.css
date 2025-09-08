@@ -30,6 +30,12 @@
 .social-btns .btn.GitHub .fa {
   color: #3b5998;
 }
+.social-btns .btn.BitBucket:before {
+  background-color: #3b5998;
+}
+.social-btns .btn.BitBucket .fa {
+  color: #3b5998;
+}
 .social-btns .btn.email:before {
   background-color: #00aff0;
 }

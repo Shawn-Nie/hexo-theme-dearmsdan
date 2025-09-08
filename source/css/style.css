@@ -1,4 +1,4 @@
-/*
+﻿/*
 ************
 ****  
 ****  通配设置
@@ -6,12 +6,20 @@
 ***********
 */
 body{
-    font-size: 19px;
+    font-size: 14px;
     color: #676a6d!important;
 	margin: 0px;
   	font-family: "Century Gothic", "Lato", sans-serif;
 	background: #ececfa!important
 }
+blockquote {
+    padding: 10px 20px;
+    margin: 0 0 20px;
+    font-size: 12px;
+    border-left: 6px solid #e6e6e6;
+    background-color: #c7d1da!important;
+}
+
 body {
 	margin: 0 auto;
 	padding: 0;
@@ -470,7 +478,6 @@ li {
 	list-style: none;
 }
 img {
-	border: 0;
 	vertical-align: middle;
 }
 .mb-20 {
@@ -487,7 +494,6 @@ img {
 }
 .carousel-inner > .item > img, .carousel-inner > .item > a > img {
 	line-height: 1;
-	width: 100%;
 }
  .uicss-cn::-webkit-scrollbar {
 max-width: 10px;
@@ -843,6 +849,7 @@ mjx-container.MathJax.CtxtMenu_Attached_0 {
 .mobile-inner img {
 	width: 100%;
 	margin-bottom: 30px;
+	border: 1px solid grey
 }
 .mobile-inner p {
 	color: #676767;
@@ -851,6 +858,7 @@ mjx-container.MathJax.CtxtMenu_Attached_0 {
 	padding-bottom: 30px;
 	padding-right: 30px;
 	padding-left: 30px;
+	border: 1px solid grey;
 	margin: 0;
 }
 .mobile-inner-header {
@@ -1085,7 +1093,7 @@ transform: scale(1, 1);
 	list-style: none;
     text-align: center;
     display: inline-block;
-    border-radius: 15px;
+    border-radius: 5px;
     margin-top: -10px;    
 	font-size: 32px;
 }
@@ -1102,13 +1110,14 @@ transform: scale(1, 1);
 }
 .dearmsdan-post img{
 	width: auto;
-	max-width: 100%;
 }
 #dearmsdanPost article img{
-	width: 88%;
-	max-width: 100%;
-    margin: auto;
-    display: block;
+	width: auto;
+	max-width: 75%;
+    	margin: auto;
+    	display: block;
+	border: 1px solid grey;
+	border-radius:5px;
 }
 #dearmsdanPost article video{
 	width: 100%;
@@ -1437,3 +1446,16 @@ figure td:nth-child(2) pre{
         background-position: -100% 0
     }
 }
+
+table, table td {
+	border:1px solid grey
+}
+
+body {counter-reset:section}
+body h1{counter-reset:sub-section}
+body h2{counter-reset:composite}
+body h3{counter-reset:detail}
+/* body h1:before{content:counter(section) " ";counter-increment:section} */
+body h2:before{content:counter-increment:sub-section}
+body h3:before{content:counter-increment:composite}
+body h4:before{content:counter-increment:detail}
