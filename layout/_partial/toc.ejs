@@ -1,10 +1,10 @@
-
+﻿
 <div id="modal" style="display:none">
 
 <aside id="article-toc" class="fixed-toc">
     <div id="article-toc-inner">
         <strong class="sidebar-title">目录</strong>
-        <%- toc(page.content, {list_number: false}) %>
+	<%- toc((page.encrypt == true) ? page.origin : page.content, {list_number: false}) %>
     </div>
 </aside>
 </div>
